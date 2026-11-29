@@ -70,4 +70,3 @@ If my apps, packages or talks have been helpful, I'd really appreciate your supp
 #### 📫 Contact
 
 - GitHub: [@metal-president](https://github.com/metal-president)
-- Sponsor: [github.com/sponsors/metal-president](https://github.com/sponsors/metal-president)
