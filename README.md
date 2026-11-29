@@ -59,6 +59,15 @@ Mobile app engineer based in Japan 🇯🇵 — building iOS / Android / Flutter
   <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=metal-president&theme=default" alt="GitHub stats" />
 </a>
 
+#### 💖 Sponsor
+
+If my apps, packages or talks have been helpful, I'd really appreciate your support on GitHub Sponsors.
+
+アプリやパッケージ、登壇内容が役に立ったら、GitHub Sponsors で応援していただけると嬉しいです。
+
+[![Sponsor @metal-president](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/metal-president)
+
 #### 📫 Contact
 
 - GitHub: [@metal-president](https://github.com/metal-president)
+- Sponsor: [github.com/sponsors/metal-president](https://github.com/sponsors/metal-president)
