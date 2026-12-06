@@ -23,6 +23,19 @@ Mobile app engineer based in Japan 🇯🇵 — building iOS / Android / Flutter
   </tr>
 </table>
 
+#### 🌐 Web
+
+<table>
+  <tr>
+    <td valign="top">
+      <h4><a href="https://karui-bousai.jp/">karui-bousai.jp</a> — Lightweight Disaster Info (Japan only)</h4>
+      <p>An unofficial, text-only site for when municipal websites are hard to reach due to heavy traffic during a disaster. It lists designated emergency evacuation sites and shelters by municipality, covering all 47 prefectures, along with emergency phone numbers and links to official evacuation information (it does not show live evacuation orders or shelter openings). No ads, analytics or cookies, and pages you've opened once stay viewable offline. Japanese only.</p>
+      <p><sub>災害時のアクセス集中で自治体の公式サイトが開きにくいときのための、文字だけの軽い非公式ページ(日本国内向け)。全 47 都道府県の市区町村ごとの指定緊急避難場所・指定避難所の一覧、緊急の電話番号、公式の避難情報へのリンクを掲載(避難指示や避難所の開設状況は表示しません)。一度開いたページはオフラインでも表示できます。</sub></p>
+      <p><sub>Static site · Offline support · Data: GSI (Geospatial Information Authority of Japan)</sub></p>
+    </td>
+  </tr>
+</table>
+
 #### 📦 Flutter Packages
 
 | Package | Description | Version | Likes | Points |
